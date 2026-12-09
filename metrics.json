@@ -1,6 +1,6 @@
 {
   "claude_code": 9,
-  "opencode": 1,
+  "opencode": 0,
   "antigravity": 0,
   "agents_md": 7,
   "repos": 63,
@@ -8,9 +8,9 @@
   "active365": 14,
   "osi_active": 10,
   "ci_repos": 13,
-  "workflows": 26,
-  "commits": 391,
+  "workflows": 23,
+  "commits": 394,
   "agent_commits": 263,
   "stars": 1,
-  "updated": "2026-12-08 18:43 UTC"
+  "updated": "2026-12-09 21:18 UTC"
 }
