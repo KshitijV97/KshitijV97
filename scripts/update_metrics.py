@@ -165,15 +165,15 @@ def main() -> int:
 
     m = collect(args.user, token)
     readme = Path(args.readme)
-    text = readme.read_text()
+    text = readme.read_text(encoding="utf-8")
     if START not in text or END not in text:
         print(f"markers {START} / {END} not found in {readme}", file=sys.stderr)
         return 1
     head, rest = text.split(START, 1)
     _, tail = rest.split(END, 1)
-    readme.write_text(f"{head}{START}\n{render(m, args.user)}\n{END}{tail}")
+    readme.write_text(f"{head}{START}\n{render(m, args.user)}\n{END}{tail}", encoding="utf-8")
     if args.json:
-        Path(args.json).write_text(json.dumps(m, indent=2) + "\n")
+        Path(args.json).write_text(json.dumps(m, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(m, indent=2))
     return 0
 
