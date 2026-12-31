@@ -75,7 +75,7 @@ Agent-written commits carry a `Co-Authored-By` trailer, so you can check which c
 <!-- METRICS:START -->
 | Signal | Value | Measured as |
 |:--|:--|:--|
-| Commits to my public repos, last 12 months | **552** | <sub>author = me, non-fork repos</sub> |
+| Commits to my public repos, last 12 months | **557** | <sub>author = me, non-fork repos</sub> |
 | …of which written with a coding agent | **327** (59%) | <sub>commit carries a `Co-Authored-By` trailer naming the agent</sub> |
 | Active repos with an agent contract | **7 AGENTS.md** · **9 CLAUDE.md** | <sub>file at repo root</sub> |
 | Repos configured for Claude Code / OpenCode / Antigravity | **9** / **1** / **0** | <sub>`CLAUDE.md`·`.claude/` / `opencode.json`·`.opencode/` / `.agent/`·`GEMINI.md`</sub> |
@@ -83,7 +83,7 @@ Agent-written commits carry a `Co-Authored-By` trailer, so you can check which c
 | Active repos under an OSI-approved licence | **10** of 15 | <sub>GitHub-detected SPDX id</sub> |
 | Repos with commits in the last 90 days | **15** | <sub>of 25 public originals</sub> |
 
-<sub>Regenerated daily from the public GitHub API by [`update_metrics.py`](scripts/update_metrics.py) · last run 2026-12-30 14:30 UTC · "active" = a non-licence commit in the last 12 months</sub>
+<sub>Regenerated daily from the public GitHub API by [`update_metrics.py`](scripts/update_metrics.py) · last run 2026-12-31 14:42 UTC · "active" = a non-licence commit in the last 12 months</sub>
 <!-- METRICS:END -->
 
 ---
